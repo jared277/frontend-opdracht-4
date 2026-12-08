@@ -1,0 +1,51 @@
+.body {
+    height: 300vh;
+}
+
+
+
+.navbar {
+    background-color: #3b6896;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    z-index: 1;
+}
+
+.hero {
+    height: 100vh;
+    width: 100%;
+    background-image: url(images/lor.jpg);
+    background-position: center center;
+    background-size: cover;
+}
+
+.hero-card {
+    padding: 1em;
+    margin-top: 7vh;
+    background-color: black;
+    width: 20%;
+    position: absolute;
+    bottom: 50%;
+    left: 5%;
+}
+
+.text-container {
+    padding: 2em;
+    margin-top: 7vh;
+    background-color: white;
+    width: 70%;
+    position: absolute;
+    bottom: -50%;
+    left: 20%;
+    flex-wrap: wrap;
+}
+.white {
+    color: white;
+}
+
+.nav-link{
+    color: white;
+}
